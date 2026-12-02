@@ -8,11 +8,11 @@
     "prettier": "@eejit/prettier-config",
     "dependencies": {
         "chalk": "^6.0.1",
-        "z3-solver": "^5.2.0"
+        "z3-solver": "^5.4.1"
     },
     "devDependencies": {
-        "@eejit/eslint-config-typescript": "^20.5.0",
+        "@eejit/eslint-config-typescript": "^20.6.0",
         "@eejit/prettier-config": "^3.7.0",
-        "typescript": "^6.0.2"
+        "typescript": "^6.0.3"
     }
 }

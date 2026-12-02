@@ -18,6 +18,7 @@ export default defineConfig(
         rules: {
             '@typescript-eslint/no-misused-spread': 'off',
             'unicorn/no-array-sort': 'off',
+            'unicorn/no-top-level-assignment-in-function': 'off',
         },
     },
 );
